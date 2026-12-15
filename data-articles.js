@@ -15,6 +15,14 @@
  */
 const ARTICLES = [
   {
+    id: "0022",
+    date: "2026-12-04",
+    categorie: "Sondes",
+    titre: "Voyageur 1, une prouesse de l'humanité",
+    image: "/assets/articles/0022.jpg",
+    extrait: "."
+  },
+  {
   id: "0021",
   date: "2026-11-07",
   categorie: "Système solaire",
