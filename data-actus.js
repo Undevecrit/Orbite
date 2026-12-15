@@ -8,6 +8,13 @@
  */
 const ACTUS = [
   {
+    date: 2026-12-15",
+    titre: "Voyager 1 rétablit le contact après un mois de silence.",
+    image: "/assets/actus/2026-12-15-contact-voyager.jpg",
+    resume: "Après quatre semaines de silence télémétrique, la sonde Voyager 1 de la NASA a repris l'envoi de ses données techniques. Situé à 25,9 milliards de kilomètres de la Terre, le vaisseau de 1977 a été dépanné grâce à la réinitialisation de son ordinateur de bord.",
+    source: "Cité de l'espace - Toulouse"
+  },
+  {
     date: "2026-11-05",
     titre: "Fin de mission pour le télescope spatial Swift",
     image: "/assets/actus/2026-11-05-fin-de-mission-pour-le-telesco.jpg",
