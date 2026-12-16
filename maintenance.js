@@ -11,7 +11,7 @@
    qui désactive JavaScript). C'est un écran « on revient bientôt ».
    ========================================================================= */
 (function () {
-  var MAINTENANCE = true;
+  var MAINTENANCE = false;
   var RETOUR = "14h";   // texte du « Retour estimé »
 
   if (!MAINTENANCE) return;
