@@ -8,6 +8,13 @@
  */
 const ACTUS = [
   {
+    date: "2026-12-16",
+    titre: "L'Europe veut son propre véhicule spatial",
+    image: "/assets/actus/2026-12-16-vehicule.jpeg",
+    resume: "Lors de la Réunion ministérielle intermédiaire 2026, à Rome, les pays membres de l'ESA ont voté une résolution historique pour préparer le premier véhicule spatial habité autonome européen à l'horizon 2036 et renforcer les missions d'exploration vers la Lune et Mars.",
+    source: "La Tribune"
+  },
+  {
     date: "2026-12-15",
     titre: "Voyager 1 rétablit le contact après un mois de silence.",
     image: "/assets/actus/2026-12-15-contact-voyager.jpeg",
