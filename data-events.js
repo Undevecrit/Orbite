@@ -17,6 +17,13 @@ const EVENTS = [
     visibilite: "Aucune information"
    },
    {
+      date: "2026-01-3",
+      type: "meteores",
+      titre: "Pic des Quadrantides",
+      description: "...",
+      visibilite: "...",
+   },
+   {
       date: "2026-12-27",
       type: "meteores",
       titre: "Rapprochement de la Lune avec Jupiter et Mars",
