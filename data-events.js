@@ -20,8 +20,8 @@ const EVENTS = [
       date: "2026-01-3",
       type: "meteores",
       titre: "Pic des Quadrantides",
-      description: "...",
-      visibilite: "...",
+      description: "Pic d'activité très intense attendu vers 4h25 (heure de Paris) dans d'excellentes conditions d'observation grâce à l'absence de Lune.",
+      visibilite: "Très bonne dans de bonnes conditions météorologique et une pollution lumineuse très faible."
    },
    {
       date: "2026-12-27",
