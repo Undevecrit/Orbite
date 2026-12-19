@@ -15,12 +15,20 @@
  */
 const ARTICLES = [
   {
+  id: "0023",
+  date: "2026-12-19",
+  categorie: "Sondes",
+  titre: "BepiColombo : deux sondes pour Mercure",
+  image: "/assets/articles/2026-12-19-bepicolombo.jpg",
+  extrait: "Après huit ans de voyage ensemble, les deux orbiteurs de BepiColombo se sont séparés autour de Mercure dans la nuit du 9 au 10 décembre 2026. L'européen MPO étudiera la surface et l'intérieur de la planète, le japonais Mio son champ magnétique : une première dans l'histoire de l'exploration spatiale."
+  },
+  {
     id: "0022",
     date: "2026-12-04",
     categorie: "Sondes",
     titre: "Voyageur 1, une prouesse de l'humanité",
     image: "/assets/articles/0022.jpg",
-    extrait: "."
+    extrait: "Lancée en 1977 pour une mission de cinq ans, la sonde Voyageur 1 divague encore aux confins de l’Univers, près de cinquante ans plus tard. En novembre 2026, elle a franchi une étape symbolique : un jour-lumière de distance avec la Terre, soit près de 26 milliards de kilomètres."
   },
   {
   id: "0021",
