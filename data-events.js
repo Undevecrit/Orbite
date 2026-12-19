@@ -142,12 +142,12 @@ const EVENTS = [
     description: "Une Atlas V doit lancer le vaisseau Starliner de Boeing vers la Station spatiale internationale depuis Cap Canaveral, vers 20 h 35 heure de Paris. Date provisoire, à confirmer.",
     visibilite: "En direct en ligne, non visible depuis la France"
    },
-   {
+      {
     date: "2027-01-10",
     type: "lancement",
-    titre: "Lancement de la station privée Heaven 1 de Vast Space",
-    description: "Début janvier 2027, aura lieu le lancement de la première station orbitale privée. Ce petit module unique devrait être le tout premier avant-poste commercial privé en orbite. Une première mission habitée privé rejoindra la mini-station.",
-    visibilite: "Aucune information"
+    titre: "Lancement de la station privée Haven-1 de Vast Space",
+    description: "Début 2027, la société Vast Space doit lancer Haven-1, la toute première station orbitale privée. Ce module unique, envoyé en orbite par une Falcon 9 de SpaceX, servira de premier avant-poste commercial habité. Quelques semaines plus tard, une première mission privée rejoindra la mini-station à bord d'une capsule Crew Dragon. Date provisoire, à confirmer : Vast vise le premier trimestre 2027.",
+    visibilite: "Aucune information pour le moment, lancement à suivre en direct en ligne"
    },
    {
       date: "2026-01-3",
