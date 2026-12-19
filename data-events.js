@@ -158,7 +158,7 @@ const EVENTS = [
    },
    {
       date: "2026-12-27",
-      type: "meteores",
+      type: "planete",
       titre: "Rapprochement de la Lune avec Jupiter et Mars",
       description: "Rapprochement de la Lune avec Jupiter et Mars dans la constellation du Lion, visible de la fin de soirée jusqu'au matin.",
       visibilite: "Plus simple en campagne, difficile en ville a cause de la polution lumineuse."
