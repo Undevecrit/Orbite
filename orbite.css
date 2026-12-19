@@ -1420,3 +1420,123 @@ h1, h2, h3 {
 .shop-msg { margin: 8px 0 0; font-family: var(--font-mono); font-size: 0.8rem; }
 .shop-msg.err { color: #e08a7a; }
 .shop-merci { margin: 0; font-family: var(--font-mono); font-size: 0.85rem; color: var(--gold); }
+/* Orbite — bloc « passages de l'ISS par ville »
+   À ajouter à la fin de orbite.css. Réutilise les variables du site. */
+
+.iss-pass-box {
+  margin-top: 40px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 26px 24px;
+}
+
+.iss-pass-box h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  margin: 0 0 8px;
+}
+
+.iss-pass-desc {
+  color: var(--text-dim);
+  margin: 0 0 18px;
+  max-width: 62ch;
+}
+
+.iss-pass-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: end;
+}
+
+.iss-pass-form label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+}
+
+.iss-pass-form input {
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  color: var(--text);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  padding: 11px 14px;
+  min-width: min(320px, 100%);
+}
+
+.iss-pass-form input:focus {
+  border-color: var(--gold-dim);
+  outline: none;
+}
+
+.iss-pass-form button {
+  background: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius);
+  color: #14140f;
+  font-family: var(--font-body);
+  font-weight: 600;
+  padding: 11px 20px;
+  cursor: pointer;
+}
+
+.iss-pass-form button:hover:not(:disabled) {
+  background: var(--gold-dim);
+  border-color: var(--gold-dim);
+}
+
+.iss-pass-form button:disabled {
+  background: var(--surface-2);
+  border-color: var(--surface-2);
+  color: var(--text-dim);
+  cursor: wait;
+}
+
+.iss-pass-status {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--gold);
+  min-height: 1.2em;
+  margin: 14px 0 0;
+}
+
+.iss-pass-intro {
+  color: var(--text-dim);
+  margin: 18px 0 12px;
+}
+
+.iss-pass-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin-top: 10px;
+}
+
+.iss-pass-card:hover {
+  border-color: var(--gold-dim);
+}
+
+.iss-pass-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  margin: 0 0 6px;
+  text-transform: capitalize;
+}
+
+.iss-pass-card p {
+  margin: 2px 0;
+  color: var(--text-dim);
+}
+
+.iss-pass-source {
+  color: var(--text-dim);
+  font-size: 0.82rem;
+  margin: 16px 0 0;
+}
