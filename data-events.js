@@ -10,6 +10,139 @@
  */
 const EVENTS = [
    {
+    date: "2026-12-19",
+    type: "lancement",
+    titre: "Lancement Amazon Leo LF-04",
+    description: "Une Falcon 9 de SpaceX lance des satellites Amazon Leo depuis Cap Canaveral, vers 9 h 53 heure de Paris.",
+    visibilite: "En direct en ligne, non visible depuis la France"
+   },
+   {
+    date: "2026-12-20",
+    type: "lancement",
+    titre: "Lancement MetOp-SG B1 par Ariane 62",
+    description: "Ariane 62 lance le satellite météorologique européen MetOp-SG B1 depuis Kourou, vers 1 h 36 heure de Paris.",
+    visibilite: "En direct en ligne, non visible depuis la France métropolitaine"
+   },
+   {
+    date: "2026-12-20",
+    type: "lancement",
+    titre: "Starship Flight 16",
+    description: "Vol d'essai du Starship de SpaceX depuis le Texas, vers 22 h 00 heure de Paris, avec des satellites Starlink à bord selon le manifeste actuel.",
+    visibilite: "En direct en ligne, non visible depuis la France"
+   },
+   {
+    date: "2026-12-21",
+    type: "saison",
+    titre: "Solstice d'hiver",
+    description: "À 21 h 50, l'hiver astronomique commence dans l'hémisphère nord : c'est le jour le plus court et la nuit la plus longue de l'année.",
+    visibilite: "France métropolitaine et hémisphère nord"
+   },
+   {
+    date: "2026-12-21",
+    type: "lune",
+    titre: "La Lune occulte les Pléiades",
+    description: "Dans la soirée, la Lune passe devant l'amas des Pléiades et en masque temporairement les étoiles.",
+    visibilite: "Visible depuis la France si le ciel est dégagé, jumelles conseillées"
+   },
+   {
+    date: "2026-12-22",
+    type: "meteores",
+    titre: "Maximum des Ursides",
+    description: "Pic de la pluie d'étoiles filantes des Ursides vers 23 h 17. Activité modeste, environ 10 météores par heure au maximum théorique, et Lune presque pleine qui gênera beaucoup l'observation.",
+    visibilite: "France métropolitaine, observation difficile à cause de la Lune"
+   },
+   {
+    date: "2026-12-23",
+    type: "lancement",
+    titre: "Lancement IRIDE 1 par Vega-C",
+    description: "Une Vega-C lance les premiers satellites d'observation de la Terre IRIDE depuis Kourou, vers 10 h 44 heure de Paris.",
+    visibilite: "En direct en ligne, non visible depuis la France métropolitaine"
+   },
+   {
+    date: "2026-12-24",
+    type: "lune",
+    titre: "Pleine Lune Froide, la plus proche de 2026",
+    description: "Pleine Lune à 2 h 28, à environ 356 700 km de la Terre : c'est la pleine Lune la plus proche de l'année 2026, souvent appelée super Lune.",
+    visibilite: "Visible toute la nuit depuis la France, à l'œil nu"
+   },
+   {
+    date: "2026-12-27",
+    type: "planete",
+    titre: "Rapprochement de la Lune et de Jupiter",
+    description: "La Lune rejoint Jupiter dans le ciel. Le couple est au mieux dans la nuit du 27 au 28 décembre, haut vers le sud en fin de nuit.",
+    visibilite: "Visible depuis la France en fin de nuit, à l'œil nu et aux jumelles"
+   },
+   {
+    date: "2026-12-28",
+    type: "planete",
+    titre: "La Lune près de Mars",
+    description: "Après Jupiter, la Lune passe près de Mars, reconnaissable à sa teinte orangée.",
+    visibilite: "Visible depuis la France en fin de nuit, à l'œil nu"
+   },
+   {
+    date: "2026-12-30",
+    type: "lune",
+    titre: "Dernier quartier de Lune",
+    description: "La Lune atteint son dernier quartier vers 20 h 00. Elle se lève vers minuit et reste visible jusqu'au matin.",
+    visibilite: "Visible depuis la France en seconde partie de nuit"
+   },
+   {
+    date: "2027-01-03",
+    type: "planete",
+    titre: "Vénus au plus loin du Soleil le matin",
+    description: "Vénus atteint sa plus grande élongation du matin, à 47 degrés du Soleil. Elle domine le ciel de l'aube au sud-est, très brillante.",
+    visibilite: "Visible depuis la France avant le lever du Soleil, à l'œil nu"
+   },
+   {
+    date: "2027-01-03",
+    type: "saison",
+    titre: "La Terre au périhélie",
+    description: "La Terre passe au plus près du Soleil sur son orbite, à environ 147 millions de kilomètres. Cela ne rend pas l'hiver plus doux : ce sont les saisons, liées à l'inclinaison de l'axe terrestre, qui comptent.",
+    visibilite: "Événement global, non observable directement"
+   },
+   {
+    date: "2027-01-04",
+    type: "meteores",
+    titre: "Maximum des Quadrantides",
+    description: "Pic bref et intense dans la nuit du 3 au 4 janvier, vers 4 h 34. Jusqu'à 80 à 120 météores par heure au maximum théorique, avec une Lune en fin croissant qui ne gêne presque pas.",
+    visibilite: "Très favorable depuis la France, avant l'aube, loin des lumières"
+   },
+   {
+    date: "2027-01-07",
+    type: "lune",
+    titre: "Nouvelle Lune",
+    description: "Nouvelle Lune à 21 h 25 : le ciel nocturne est au plus noir, idéal pour observer les étoiles et les objets du ciel profond.",
+    visibilite: "France métropolitaine, ciel sombre toute la nuit"
+   },
+   {
+    date: "2027-01-07",
+    type: "planete",
+    titre: "Opposition de Cérès",
+    description: "La planète naine Cérès, dans la ceinture d'astéroïdes entre Mars et Jupiter, est à l'opposition et visible toute la nuit.",
+    visibilite: "Visible depuis la France au télescope, avec une carte du ciel"
+   },
+   {
+    date: "2027-01-14",
+    type: "planete",
+    titre: "Rapprochement de la Lune et de Saturne",
+    description: "La Lune passe près de Saturne dans le ciel du soir.",
+    visibilite: "Visible depuis la France en début de soirée, à l'œil nu et aux jumelles"
+   },
+   {
+    date: "2027-01-15",
+    type: "lune",
+    titre: "Premier quartier de Lune",
+    description: "Premier quartier à 21 h 35 : la moitié droite de la Lune est éclairée, parfaite pour observer ses cratères le long du terminateur.",
+    visibilite: "Visible depuis la France en soirée, à l'œil nu et aux jumelles"
+   },
+   {
+    date: "2027-01-19",
+    type: "lancement",
+    titre: "Lancement Starliner-1",
+    description: "Une Atlas V doit lancer le vaisseau Starliner de Boeing vers la Station spatiale internationale depuis Cap Canaveral, vers 20 h 35 heure de Paris. Date provisoire, à confirmer.",
+    visibilite: "En direct en ligne, non visible depuis la France"
+   },
+   {
     date: "2027-01-10",
     type: "lancement",
     titre: "Lancement de la station privée Heaven 1 de Vast Space",
